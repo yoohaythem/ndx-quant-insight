@@ -52,6 +52,31 @@ To guard against in-sample illusion caused by rule complexity, V10 went through 
   * Benchmark returned `+214.7%` cumulative (`17.8%` CAGR) with a `-35.56%` max drawdown.
   * V10 maintained a balanced dynamic mix of **`64.9%` NDX / `21.7%` Gold / `13.3%` Cash**, achieving **`58.4%` CAGR**, a **`3.43` Calmar ratio**, and a max drawdown of **`-17.02%`**.
 
+### 3.3 Year-by-Year Comparison (USD $)
+
+| Year | Strategy Return | Benchmark Return | Excess (pp) | Ending / Latest Equity | Benchmark Equity |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| 2006 | 17.90% | 3.60% | 14.30 | $11,790.39 | $10,360.12 |
+| 2007 | 30.74% | 18.50% | 12.23 | $15,216.44 | $12,294.45 |
+| 2008 | 63.41% | -40.89% | 104.29 | $25,517.63 | $7,144.88 |
+| 2009 | 86.02% | 47.21% | 38.81 | $49,506.84 | $10,969.91 |
+| 2010 | 24.72% | 17.55% | 7.17 | $62,988.82 | $13,078.32 |
+| 2011 | 53.43% | 1.05% | 52.38 | $96,744.59 | $13,431.95 |
+| 2012 | 2.75% | 14.60% | -11.84 | $101,335.65 | $15,691.02 |
+| 2013 | 32.40% | 30.79% | 1.61 | $135,200.89 | $21,181.37 |
+| 2014 | 20.65% | 18.88% | 1.77 | $161,831.25 | $24,980.57 |
+| 2015 | 21.61% | 8.58% | 13.03 | $196,523.43 | $27,085.67 |
+| 2016 | 19.78% | 8.13% | 11.65 | $235,394.93 | $28,679.88 |
+| 2017 | 30.24% | 30.24% | 0.00 | $309,581.11 | $37,718.52 |
+| 2018 | 31.96% | -2.79% | 34.74 | $415,847.57 | $37,326.62 |
+| 2019 | 55.22% | 37.29% | 17.93 | $651,390.95 | $51,497.32 |
+| 2020 | 126.96% | 45.27% | 81.69 | $1,501,940.03 | $75,999.83 |
+| 2021 | 28.33% | 28.56% | -0.23 | $1,979,780.01 | $96,236.53 |
+| 2022 | 85.47% | -33.71% | 119.18 | $3,671,883.27 | $64,509.77 |
+| 2023 | 41.06% | 54.90% | -13.83 | $5,143,186.43 | $99,219.44 |
+| 2024 | 30.34% | 27.01% | 3.33 | $6,591,315.91 | $123,904.93 |
+| 2025 | 48.09% | 20.38% | 27.71 | $9,950,296.00 | $148,893.76 |
+| 2026 | 67.58% | 10.78% | 56.80 | $16,459,592.50 | $164,666.45 |
 ---
 
 ## 4. Metric Definitions
@@ -64,10 +89,6 @@ To guard against in-sample illusion caused by rule complexity, V10 went through 
 * **Rebalances / Allocation**: Reflects turnover frequency and average time-in-market across `NDX / Gold / Cash`.
 
 
-<img width="1920" height="869" alt="image" src="https://github.com/user-attachments/assets/36cb0820-5aa9-4bc2-895c-a3f3106f156b" />
+<img width="1475" height="868" alt="c396e88ff11da6f35347f196edac137d" src="https://github.com/user-attachments/assets/62fb5682-cc45-4a77-ab09-78105ce83d6b" />
 
-<img width="1920" height="869" alt="image" src="https://github.com/user-attachments/assets/75661ed9-35f0-43a6-931f-e3d9682b0fc4" />
-
-<img width="821" height="869" alt="image" src="https://github.com/user-attachments/assets/c4a3004c-a812-418d-a0cd-1e02e75cdf36" />
-
-
+<img width="1393" height="520" alt="647d46c7b92104d7ea700c6020a50288" src="https://github.com/user-attachments/assets/615377d7-03b6-4905-a181-2f0c30455006" />
