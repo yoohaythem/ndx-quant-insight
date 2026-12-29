@@ -62,3 +62,12 @@ To guard against in-sample illusion caused by rule complexity, V10 went through 
 * **Sharpe Ratio**: Excess return earned per unit of total volatility; higher values indicate smoother equity curves.
 * **Calmar Ratio**: `CAGR / |MDD|`, measuring return efficiency relative to tail drawdown risk.
 * **Rebalances / Allocation**: Reflects turnover frequency and average time-in-market across `NDX / Gold / Cash`.
+
+
+<img width="1920" height="869" alt="image" src="https://github.com/user-attachments/assets/36cb0820-5aa9-4bc2-895c-a3f3106f156b" />
+
+<img width="1920" height="869" alt="image" src="https://github.com/user-attachments/assets/75661ed9-35f0-43a6-931f-e3d9682b0fc4" />
+
+<img width="821" height="869" alt="image" src="https://github.com/user-attachments/assets/c4a3004c-a812-418d-a0cd-1e02e75cdf36" />
+
+
