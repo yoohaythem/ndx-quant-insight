@@ -92,5 +92,5 @@ V10 是**纳斯达克100 量化择时策略台**中的旗舰轮动版本，在�
 
 <img width="1475" height="868" alt="c396e88ff11da6f35347f196edac137d" src="https://github.com/user-attachments/assets/03337d8e-ceab-47a5-abc6-24637cb582cf" />
 
+<img width="1393" height="520" alt="647d46c7b92104d7ea700c6020a50288" src="https://github.com/user-attachments/assets/db9f12f3-2a19-4c8b-bd71-0c32f0f8f35c" />
 
-<img width="821" height="869" alt="image" src="https://github.com/user-attachments/assets/8f227f5c-9bea-4465-8ab3-94856f0449dc" />
