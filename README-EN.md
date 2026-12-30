@@ -1,4 +1,13 @@
 # NASDAQ-100 Quantitative Timing Strategy Platform
+
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/e3508481-aeb3-4f8f-b69b-e92d22c498ab" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/ada59574-d426-4d87-8a94-08e69a75780d" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/af8e61b0-20a9-4841-84a2-a7a958988d9e" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/d171127f-c131-4d4d-a2b9-997b2216894c" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/9defb529-ffc9-4b06-9eab-bfc4e9e93954" />
+
+
+
 ## 1. Strategy Overview
 
 V10 is the flagship rotation release of the **NASDAQ-100 Quantitative Timing Strategy Platform**. Built within a strictly unleveraged framework, it orchestrates **9 strongly correlated market indicators across 17 strategy gates** to capture primary uptrends while compressing tail drawdowns and enhancing risk-adjusted returns.
