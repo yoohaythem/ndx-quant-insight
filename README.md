@@ -1,4 +1,14 @@
 # 纳斯达克100 量化择时策略台
+
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/8d0e9681-2e59-436a-b047-1862cf3fe9c6" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/51aa5ede-6eb5-47b9-80ba-e16b959da98c" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/fd7e281d-5de2-4e91-9c53-5962d9431800" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/26a18563-f20b-4474-8159-50a4714d8fff" />
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/3bba7932-a7f1-4d90-96f5-4a9488bfc109" />
+
+
+
+
 ## 1. 策略概述
 
 V10 是**纳斯达克100 量化择时策略台**中的旗舰轮动版本，在无杠杆框架下围绕多维市场共振与跨资产避险构建了一套 **9 类强相关指标、17 项策略门控**协同的决策体系，目标是在保留主升段参与度的同时压低极端回撤并提升收益回撤比。
